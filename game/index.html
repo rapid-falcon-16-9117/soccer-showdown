@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Street Soccer Showdown — Harbor Rovers vs Mountain Foxes</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0c2417; }
+  body {
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+    color: #eaf6ee;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+  #stage { margin-top: 10px; }
+  canvas {
+    display: block;
+    width: min(1200px, 96vw);
+    height: auto;
+    border: 4px solid #1d4d33;
+    border-radius: 10px;
+    background: #1d7a3d;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+  }
+  #help {
+    max-width: 1180px;
+    padding: 10px 14px 18px;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #cfe8d6;
+    text-align: center;
+  }
+  #help b { color: #ffd94d; }
+  #help .keys {
+    display: inline-block;
+    background: #143626;
+    border: 1px solid #2c6b44;
+    border-radius: 6px;
+    padding: 2px 8px;
+    margin: 0 2px;
+    font-weight: bold;
+    color: #fff;
+  }
+</style>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="pitch" width="1200" height="720"></canvas>
+  </div>
+  <div id="help">
+    <b>Street Soccer Showdown</b> — Harbor Rovers (teal) vs Mountain Foxes (orange) &middot; 2-minute match, 5-a-side.<br>
+    Move: <span class="keys">W A S D</span> or <span class="keys">Arrow keys</span> &middot;
+    Sprint: <span class="keys">Shift</span> (drains stamina) &middot;
+    Shoot / tackle: <span class="keys">Space</span> &middot;
+    Switch player: <span class="keys">Tab</span> &middot;
+    Mouse click: pass or shoot toward the click &middot;
+    Restart after full time: <span class="keys">R</span>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
